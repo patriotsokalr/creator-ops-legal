@@ -32,6 +32,10 @@ permissions granted on TikTok's authorization screen:</p>
 <li><strong>Basic profile information</strong> (<code>user.info.basic</code>, <code>user.info.profile</code>): the account's
 open ID, display name, username and avatar, used to show which account is connected.</li>
 <li><strong>Access and refresh tokens</strong>, used only to publish videos to that same account.</li>
+<li><strong>Account statistics</strong> (<code>user.info.stats</code>): follower, following, like and video counts of the
+connected account, shown in the scheduler.</li>
+<li><strong>The connected account's own videos</strong> (<code>video.list</code>): basic data about videos already posted
+by that account, used to confirm posts and avoid duplicates.</li>
 <li><strong>Publishing results</strong> from the Content Posting API (<code>video.upload</code>, <code>video.publish</code>):
 upload/publish status and the resulting post ID, used to confirm a video was posted and to avoid duplicate posts.</li>
 </ul>
