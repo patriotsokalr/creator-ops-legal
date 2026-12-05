@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Creator Ops</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p class="nav"><a href="index.html">Creator Ops</a> · <a href="terms.html">Terms of Service</a> · <strong>Privacy Policy</strong></p>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: December 4, 2026</p>
+
+<h2>1. What Creator Ops is</h2>
+<p>Creator Ops ("the App", "we") is a private, self-hosted tool that one creator runs on their own computer to manage their
+own short-form video channels. It researches content ideas, edits short videos from footage the operator has the rights to
+use, and publishes those videos to the operator's own accounts on YouTube and TikTok through a self-hosted copy of the
+open-source scheduler Postiz. The App is not a public service: there are no user sign-ups, and the only person who signs in
+with a TikTok or YouTube account is the operator, using their own accounts.</p>
+
+<h2>2. Where data is stored</h2>
+<p>All data the App handles is stored <strong>locally on the operator's computer</strong>: in a local SQLite database, in
+local files, and in the local Postiz database. The App and Postiz listen only on <code>localhost</code> and are not
+reachable from the internet. We do not run servers that receive your data, and we do not sell, rent, or share data with
+advertisers or data brokers. The App contains no advertising, tracking pixels, or third-party analytics.</p>
+
+<h2>3. Data we collect from TikTok</h2>
+<p>When the operator connects their TikTok account (via TikTok Login Kit inside Postiz), TikTok provides, depending on the
+permissions granted on TikTok's authorization screen:</p>
+<ul>
+<li><strong>Basic profile information</strong> (<code>user.info.basic</code>, <code>user.info.profile</code>): the account's
+open ID, display name, username and avatar, used to show which account is connected.</li>
+<li><strong>Access and refresh tokens</strong>, used only to publish videos to that same account.</li>
+<li><strong>Publishing results</strong> from the Content Posting API (<code>video.upload</code>, <code>video.publish</code>):
+upload/publish status and the resulting post ID, used to confirm a video was posted and to avoid duplicate posts.</li>
+</ul>
+<p>We do not collect TikTok data about other users, followers, comments, messages, or contacts.</p>
+
+<h2>4. Other data the App processes</h2>
+<ul>
+<li><strong>YouTube (Google) data</strong>: with the operator's consent via Google OAuth, the App reads the operator's own
+channel statistics, video metadata and YouTube Analytics, and can upload or edit the operator's own videos. Public video
+metadata (titles, view counts, license) is read via the YouTube Data API for research and to verify reuse rights.
+Use of Google data follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+Services User Data Policy</a>.</li>
+<li><strong>Source footage</strong>: videos the operator has rights to use (Creative Commons-licensed videos, footage from
+creators who granted permission, or files the operator provides) are downloaded and transcribed <em>locally</em>.</li>
+<li><strong>Generated content</strong>: edited videos, thumbnails, titles, descriptions and tags.</li>
+<li><strong>Operational logs</strong>: job history, errors and publishing status.</li>
+<li><strong>API credentials</strong>: the operator's own API keys and OAuth tokens. These are encrypted at rest
+(Fernet/AES with the key held in the operating system's credential manager) and are never shown in the browser.</li>
+</ul>
+
+<h2>5. Third-party services</h2>
+<p>To perform its functions the App sends limited data to these services, under their own privacy policies:</p>
+<ul>
+<li><strong>TikTok</strong> - the operator's videos, captions and post settings, to publish them
+(<a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok Privacy Policy</a>).</li>
+<li><strong>Google / YouTube</strong> - API requests and video uploads
+(<a href="https://policies.google.com/privacy">Google Privacy Policy</a>).</li>
+<li><strong>Anthropic (Claude API)</strong> - short text only (e.g. transcript excerpts, video titles, trend summaries) to
+draft titles, descriptions and hooks. No TikTok tokens or profile data are sent
+(<a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>).</li>
+<li><strong>vidIQ</strong> - search keywords for trend research.</li>
+</ul>
+
+<h2>6. How long data is kept</h2>
+<p>Data stays on the operator's computer until the operator deletes it. TikTok tokens are kept while the account remains
+connected and are deleted when the account is disconnected in Postiz. Downloaded footage and renders can be deleted at any
+time by deleting the local files.</p>
+
+<h2>7. Your choices and rights</h2>
+<ul>
+<li>You can disconnect TikTok at any time in Postiz, or revoke access in the TikTok app under
+<em>Settings and privacy &rarr; Security &rarr; Manage app permissions</em>.</li>
+<li>You can revoke Google access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>To request access to or deletion of any data the App holds about you, contact us (section 10). Because all data is
+local, deletion is completed by removing it from the operator's computer.</li>
+</ul>
+
+<h2>8. Security</h2>
+<p>Credentials are encrypted at rest, the App only accepts connections from the local machine, and dashboard requests
+require a per-installation session token. No method of storage is perfectly secure, but data never leaves the operator's
+computer except as described in section 5.</p>
+
+<h2>9. Children</h2>
+<p>The App is not directed to children under 13 (or the minimum age in your country) and does not knowingly collect their
+data.</p>
+
+<h2>10. Contact and changes</h2>
+<p>Questions or requests: open an issue at <a href="https://github.com/patriotsokalr/creator-ops-legal/issues">https://github.com/patriotsokalr/creator-ops-legal/issues</a>. We may update this policy; the
+effective date above will change when we do.</p>
+</main>
+</body>
+</html>
